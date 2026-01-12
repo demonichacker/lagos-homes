@@ -1,50 +1,76 @@
-# Welcome to your Expo app 👋
+# Lagos Homes 🏠✨
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A premium Real Estate application for discovering and renting homes across Lagos, Nigeria. Built with React Native and Expo, this app offers a high-end, seamless user experience tailored to the Lagos market.
 
-## Get started
+## 🌟 Key Features
 
-1. Install dependencies
+- **Premium Onboarding**: Engaging 3-slide introduction with beautiful gold-accented icons and deep blue branding.
+- **Dynamic User Experience**: Personalized greetings and profile management using the user's name captured during authentication.
+- **Smart Search & Filters**: Discover properties in specific Lagos areas (Lekki, Ikeja, Victoria Island, etc.) with intuitive filter chips.
+- **Interactive Map View**: Full-screen map integration utilizing `react-native-maps` to visualize property locations across the city.
+- **Detailed Listings**: High-quality image galleries, verified badges, detailed property stats, and direct agent contact options.
+- **Profile Management**: Full suite of user screens including Personal Info, Favorites, My Listings, Notifications, and Settings.
+- **Modern UI/UX**: Custom-designed floating tab bar, glassmorphism-inspired elements, and a sophisticated Deep Blue & Gold color palette.
 
+## 🛠️ Tech Stack
+
+- **Framework**: [Expo](https://expo.dev/) (React Native)
+- **Navigation**: [Expo Router](https://docs.expo.dev/router/introduction/) (File-based routing)
+- **Icons**: [Expo Vector Icons](https://docs.expo.dev/guides/icons/) (Ionicons)
+- **Maps**: [React Native Maps](https://github.com/react-native-maps/react-native-maps)
+- **Storage**: [@react-native-async-storage/async-storage](https://react-native-async-storage.github.io/async-storage/)
+- **Animations**: [React Native Reanimated](https://docs.swmansion.com/react-native-reanimated/)
+- **Safe Area**: [React Native Safe Area Context](https://github.com/th3rdwave/react-native-safe-area-context)
+
+## 🚀 Getting Started
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/demonichacker/lagos-homes.git
+   cd lagos-homes
+   ```
+
+2. **Install dependencies**:
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Start the development server**:
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Run on iOS/Android**:
+   - Press `i` for iOS simulator.
+   - Press `a` for Android emulator.
+   - Use the Expo Go app on your physical device to scan the QR code.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📁 Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+app/                   # Main application routes (Expo Router)
+├── (tabs)/            # Main tab-based navigation
+│   ├── index.tsx      # Home Screen
+│   ├── explore.tsx    # Map View
+│   └── _layout.tsx    # Custom Floating Tab Bar
+├── details/           # Property details screens
+│   └── [id].tsx       # Dynamic listing detail
+├── auth.tsx           # Premium Login & Signup
+├── onboarding.tsx     # Animated Onboarding
+├── profile.tsx        # User Profile Modal
+└── ...                # Other sub-screens (settings, favorites, etc.)
+assets/                # Project assets (images, fonts, logo)
+constants/             # App-wide constants and mock data
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 💎 Design Consistency
 
-## Learn more
+The app follows a strict brand guideline:
+- **Primary Color**: `#003366` (Deep Blue)
+- **Accent Color**: `#D4AF37` (Gold)
+- **Background**: `#FFFFFF` / `#F8F9FA`
+- **Typography**: Bold, clean, and professional hierarchy.
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Developed with ❤️ for Lagos.
